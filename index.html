@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2ead8">
+<title>운세첩 — 사주팔자 · 오늘의 운세 · 타로</title>
+<meta name="description" content="운세첩은 정통 만세력 기반 무료 사주팔자, 오늘의 운세, 2027 신년운세, 3장 타로를 제공하는 무료 운세 웹앱입니다.">
+<meta name="keywords" content="운세첩, 무료 사주, 만세력, 오늘의 운세, 신년운세, 무료 타로, 사주팔자">
+<link rel="canonical" href="https://go4910-dev.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="운세첩">
+<meta property="og:title" content="운세첩 — 사주팔자 · 오늘의 운세 · 타로">
+<meta property="og:description" content="정통 만세력 기반 무료 사주팔자, 오늘의 운세, 2027 신년운세, 3장 타로.">
+<meta property="og:url" content="https://go4910-dev.github.io/">
+<meta property="og:locale" content="ko_KR">
+<style>
+  :root{
+    --paper:#f2ead8; --paper-2:#e9dec6; --paper-3:#faf5e8;
+    --ink:#1c1a16; --ink-2:#4b4436; --muted:#766b58;
+    --line:#cdbc95; --gold:#b28a3c; --gold-text:#7a5a1c;
+    --red:#b3372a; --red-2:#8c281d;
+    --font-serif:Hahmlet,"Nanum Myeongjo","Noto Serif KR","Batang",serif;
+    --font-sans:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#15130f; --paper-2:#1c1914; --paper-3:#221e17;
+      --ink:#efe6d2; --ink-2:#cfc4ac; --muted:#a89b84;
+      --line:#473e2e; --gold:#cfa75a; --gold-text:#e3c17a;
+      --red:#d4533f; --red-2:#b3372a;
+    }
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    min-height:100vh; background:var(--paper); color:var(--ink);
+    font-family:var(--font-sans); line-height:1.65;
+    display:flex; flex-direction:column; align-items:center;
+    padding:34px 20px 48px;
+    background-image:radial-gradient(circle at 20% 0%,rgba(178,138,60,.10),transparent 55%),
+                     radial-gradient(circle at 100% 100%,rgba(179,55,42,.07),transparent 50%);
+  }
+  main{ width:100%; max-width:600px; }
+  .card{
+    background:var(--paper-3); border:1px solid var(--line);
+    border-radius:18px; padding:34px 28px 30px;
+    box-shadow:0 1px 0 rgba(255,255,255,.5) inset, 0 18px 36px -24px rgba(48,34,10,.55);
+  }
+  .seal{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:64px; height:64px; border-radius:12px; border:3px solid var(--red);
+    color:var(--red); font-family:var(--font-serif); font-weight:800;
+    font-size:21px; letter-spacing:2px; line-height:1.05; text-align:center;
+    transform:rotate(-4deg); margin-bottom:18px;
+  }
+  h1{
+    font-family:var(--font-serif); font-size:34px; line-height:1.25;
+    margin:0 0 6px; letter-spacing:-.5px;
+  }
+  .sub{ color:var(--muted); font-size:15px; margin:0 0 22px; }
+  .lead{ font-size:16px; color:var(--ink-2); margin:0 0 22px; }
+  ul.features{ list-style:none; margin:0 0 26px; padding:0; display:grid; gap:10px; }
+  ul.features li{
+    background:var(--paper); border:1px solid var(--line); border-radius:12px;
+    padding:12px 14px; font-size:15px;
+  }
+  ul.features li b{ color:var(--gold-text); font-weight:700; margin-right:6px; }
+  .cta{
+    display:block; width:100%; text-align:center; text-decoration:none;
+    background:var(--red); color:#fff; font-weight:700; font-size:17px;
+    padding:16px 18px; border-radius:13px; letter-spacing:.2px;
+    box-shadow:0 10px 20px -12px rgba(140,40,29,.8);
+  }
+  .cta:hover{ background:var(--red-2); }
+  .cta .arrow{ margin-left:6px; }
+  footer{
+    width:100%; max-width:600px; margin-top:22px; color:var(--muted);
+    font-size:12.5px; line-height:1.6; text-align:center;
+  }
+  footer a{ color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <div class="seal" aria-hidden="true">운세<br>첩</div>
+    <h1>운세첩</h1>
+    <p class="sub">사주팔자 · 오늘의 운세 · 2027 신년운세 · 3장 타로</p>
+    <p class="lead">
+      운세첩은 정통 만세력(24절기 태양 황경 기준)으로 사주팔자를 풀어 주는 무료 운세 웹앱입니다.
+      생년월일시만 입력하면 사주 원국, 오행, 십신, 10년 대운, 월별 운세와 3장 타로 해석까지 한 번에 볼 수 있습니다.
+    </p>
+    <ul class="features">
+      <li><b>사주팔자</b>4주 8자 원국과 오행·십신 풀이</li>
+      <li><b>오늘의 운세</b>날짜별 기운과 시기별 조언</li>
+      <li><b>신년운세</b>2026·2027 세운과 월별 흐름</li>
+      <li><b>타로</b>메이저 아르카나 3장 카드 해석</li>
+    </ul>
+    <a class="cta" href="https://go4910-dev.github.io/unsecheop/">운세첩 열기<span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+  <footer>
+    <p>운세첩은 전통 명리학과 타로를 바탕으로 한 오락·참고용 콘텐츠입니다. 의료·법률·투자 등 중요한 결정의 근거로 삼지 마세요.</p>
+  </footer>
+</main>
+</body>
+</html>
