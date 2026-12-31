@@ -3,96 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f2ead8">
+<meta name="theme-color" content="#0b2b25">
+<meta name="color-scheme" content="dark">
 <meta name="google-adsense-account" content="ca-pub-9706636371252464">
 <meta name="naver-site-verification" content="ad9e325c495cf8ae19e37617f441ee9026576c63" />
 <meta name="p:domain_verify" content="4f93b7e1bdefe201c938c30ce1fd7d72"/>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9706636371252464" crossorigin="anonymous"></script>
-<title>운세첩 — 사주팔자 · 오늘의 운세 · 타로</title>
-<meta name="description" content="운세첩은 정통 만세력 기반 무료 사주팔자, 오늘의 운세, 2027 신년운세, 3장 타로를 제공하는 무료 운세 웹앱입니다.">
-<meta name="keywords" content="운세첩, 무료 사주, 만세력, 오늘의 운세, 신년운세, 무료 타로, 사주팔자">
+<title>사주민트(SajuMint) — 사주팔자 · 오늘의 운세 · 타로</title>
+<meta name="description" content="사주민트(SajuMint)는 정통 만세력 기반 무료 사주팔자, 오늘의 운세, 2027 신년운세, 3장 타로를 제공하는 무료 운세 웹앱입니다.">
+<meta name="keywords" content="사주민트, SajuMint, 무료 사주, 만세력, 오늘의 운세, 신년운세, 무료 타로, 사주팔자">
 <link rel="canonical" href="https://go4910-dev.github.io/">
+<link rel="icon" type="image/svg+xml" href="https://go4910-dev.github.io/unsecheop/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="https://go4910-dev.github.io/unsecheop/favicon-32.png">
+<link rel="icon" type="image/png" sizes="180x180" href="https://go4910-dev.github.io/unsecheop/favicon.png">
+<link rel="apple-touch-icon" href="https://go4910-dev.github.io/unsecheop/apple-touch-icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="운세첩">
-<meta property="og:title" content="운세첩 — 사주팔자 · 오늘의 운세 · 타로">
+<meta property="og:site_name" content="사주민트">
+<meta property="og:title" content="사주민트(SajuMint) — 사주팔자 · 오늘의 운세 · 타로">
 <meta property="og:description" content="정통 만세력 기반 무료 사주팔자, 오늘의 운세, 2027 신년운세, 3장 타로.">
 <meta property="og:url" content="https://go4910-dev.github.io/">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png">
+<meta property="og:image:secure_url" content="https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="사주민트(SajuMint) — 무료 사주팔자, 오늘의 운세, 3장 타로">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="사주민트(SajuMint) — 사주팔자 · 오늘의 운세 · 타로">
+<meta name="twitter:description" content="정통 만세력 기반 무료 사주팔자, 오늘의 운세, 2027 신년운세, 3장 타로.">
+<meta name="twitter:image" content="https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "사주민트",
+  "alternateName": "SajuMint",
+  "url": "https://go4910-dev.github.io/",
+  "inLanguage": "ko",
+  "publisher": {
+    "@type": "Organization",
+    "name": "사주민트",
+    "alternateName": "SajuMint"
+  }
+}
+</script>
 <style>
   :root{
-    --paper:#f2ead8; --paper-2:#e9dec6; --paper-3:#faf5e8;
-    --ink:#1c1a16; --ink-2:#4b4436; --muted:#766b58;
-    --line:#cdbc95; --gold:#b28a3c; --gold-text:#7a5a1c;
-    --red:#b3372a; --red-2:#8c281d;
+    --bg:#071d1a; --bg-2:#0c2f28; --bg-3:#0f4438;
+    --panel:#0d2f29; --panel-2:#123c33;
+    --gold:#e3c077; --gold-2:#f0cf86; --mint:#a7ecd0; --mint-2:#7fd9b6;
+    --text:#eef7f2; --text-2:#c8ded5; --muted:#93b3a7;
+    --line:rgba(227,192,119,.28); --line-2:rgba(167,236,208,.22);
     --font-serif:Hahmlet,"Nanum Myeongjo","Noto Serif KR","Batang",serif;
     --font-sans:Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#15130f; --paper-2:#1c1914; --paper-3:#221e17;
-      --ink:#efe6d2; --ink-2:#cfc4ac; --muted:#a89b84;
-      --line:#473e2e; --gold:#cfa75a; --gold-text:#e3c17a;
-      --red:#d4533f; --red-2:#b3372a;
-    }
   }
   *{ box-sizing:border-box; }
   html,body{ margin:0; padding:0; }
   body{
-    min-height:100vh; background:var(--paper); color:var(--ink);
-    font-family:var(--font-sans); line-height:1.65;
+    min-height:100vh; color:var(--text); font-family:var(--font-sans); line-height:1.65;
     display:flex; flex-direction:column; align-items:center;
-    padding:34px 20px 48px;
-    background-image:radial-gradient(circle at 20% 0%,rgba(178,138,60,.10),transparent 55%),
-                     radial-gradient(circle at 100% 100%,rgba(179,55,42,.07),transparent 50%);
+    padding:30px 18px 44px;
+    background:
+      radial-gradient(circle at 12% 0%, rgba(127,217,182,.16), transparent 46%),
+      radial-gradient(circle at 100% 8%, rgba(227,192,119,.12), transparent 44%),
+      linear-gradient(165deg, var(--bg) 0%, var(--bg-2) 56%, var(--bg-3) 100%);
+    background-attachment:fixed;
   }
-  main{ width:100%; max-width:600px; }
+  main{ width:100%; max-width:620px; }
   .card{
-    background:var(--paper-3); border:1px solid var(--line);
-    border-radius:18px; padding:34px 28px 30px;
-    box-shadow:0 1px 0 rgba(255,255,255,.5) inset, 0 18px 36px -24px rgba(48,34,10,.55);
+    background:linear-gradient(180deg, rgba(18,60,51,.94), rgba(10,37,32,.96));
+    border:1px solid var(--line); border-radius:20px; padding:28px 24px 26px;
+    box-shadow:0 24px 60px -30px rgba(0,0,0,.75), 0 1px 0 rgba(255,255,255,.06) inset;
   }
-  .seal{
-    display:inline-flex; align-items:center; justify-content:center;
-    width:64px; height:64px; border-radius:12px; border:3px solid var(--red);
-    color:var(--red); font-family:var(--font-serif); font-weight:800;
-    font-size:21px; letter-spacing:2px; line-height:1.05; text-align:center;
-    transform:rotate(-4deg); margin-bottom:18px;
+  .brand{ display:flex; align-items:center; gap:14px; margin-bottom:20px; }
+  .brand img{ width:56px; height:56px; border-radius:14px; box-shadow:0 8px 20px -10px rgba(0,0,0,.7); }
+  .brand h1{
+    font-family:var(--font-serif); font-size:32px; line-height:1.15; margin:0;
+    letter-spacing:.04em; color:var(--text);
   }
-  h1{
-    font-family:var(--font-serif); font-size:34px; line-height:1.25;
-    margin:0 0 6px; letter-spacing:-.5px;
+  .brand .en{
+    margin:3px 0 0; font-size:12.5px; letter-spacing:.16em; color:var(--gold);
+    text-transform:uppercase; font-weight:600;
   }
-  .sub{ color:var(--muted); font-size:15px; margin:0 0 22px; }
-  .lead{ font-size:16px; color:var(--ink-2); margin:0 0 22px; }
-  ul.features{ list-style:none; margin:0 0 26px; padding:0; display:grid; gap:10px; }
+  .sub{ color:var(--text-2); font-size:15px; margin:0 0 16px; }
+  .sub b{ color:var(--mint); font-weight:700; }
+  .hero{
+    margin:0 0 18px; border-radius:14px; overflow:hidden; border:1px solid var(--line-2);
+    background:#0a2a25; line-height:0;
+  }
+  .hero img{ width:100%; height:auto; display:block; }
+  .lead{ font-size:15.5px; color:var(--text-2); margin:0 0 20px; }
+  .lead b{ color:var(--gold-2); font-weight:700; }
+  ul.features{ list-style:none; margin:0 0 22px; padding:0; display:grid; gap:10px; }
   ul.features li{
-    background:var(--paper); border:1px solid var(--line); border-radius:12px;
-    padding:12px 14px; font-size:15px;
+    background:rgba(7,29,26,.62); border:1px solid var(--line-2); border-radius:12px;
+    padding:12px 14px; font-size:14.5px; color:var(--text-2);
   }
-  ul.features li b{ color:var(--gold-text); font-weight:700; margin-right:6px; }
+  ul.features li b{ color:var(--gold-2); font-weight:700; margin-right:8px; }
   .cta{
     display:block; width:100%; text-align:center; text-decoration:none;
-    background:var(--red); color:#fff; font-weight:700; font-size:17px;
-    padding:16px 18px; border-radius:13px; letter-spacing:.2px;
-    box-shadow:0 10px 20px -12px rgba(140,40,29,.8);
+    background:linear-gradient(180deg, #f0cf86, #d9b262); color:#1a2a24;
+    font-weight:800; font-size:17px; padding:16px 18px; border-radius:13px; letter-spacing:.2px;
+    box-shadow:0 14px 26px -16px rgba(240,207,134,.75);
   }
-  .cta:hover{ background:var(--red-2); }
+  .cta:hover{ filter:brightness(1.05); }
   .cta .arrow{ margin-left:6px; }
+  .langs{ display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; justify-content:center; }
+  .langs a{
+    display:inline-block; padding:7px 12px; border-radius:999px; text-decoration:none;
+    border:1px solid var(--line-2); color:var(--text-2); font-size:13px; background:rgba(7,29,26,.5);
+  }
+  .langs a:hover{ border-color:var(--gold); color:var(--gold-2); }
   footer{
-    width:100%; max-width:600px; margin-top:22px; color:var(--muted);
+    width:100%; max-width:620px; margin-top:20px; color:var(--muted);
     font-size:12.5px; line-height:1.6; text-align:center;
   }
-  footer a{ color:var(--muted); }
+  footer p{ margin:0 0 6px; }
+  footer .copy{ color:var(--text-2); letter-spacing:.02em; }
+  @media (max-width:420px){
+    .card{ padding:22px 16px 20px; border-radius:16px; }
+    .brand h1{ font-size:27px; }
+    .brand img{ width:48px; height:48px; }
+  }
 </style>
 </head>
 <body>
 <main>
   <div class="card">
-    <div class="seal" aria-hidden="true">운세<br>첩</div>
-    <h1>운세첩</h1>
-    <p class="sub">사주팔자 · 오늘의 운세 · 2027 신년운세 · 3장 타로</p>
+    <header class="brand">
+      <img src="https://go4910-dev.github.io/unsecheop/favicon.svg" width="56" height="56" alt="사주민트(SajuMint) 로고">
+      <div>
+        <h1>사주민트</h1>
+        <p class="en">SajuMint · 사주팔자 · 오늘의 운세 · 타로</p>
+      </div>
+    </header>
+    <p class="sub"><b>사주민트(SajuMint)</b> · 사주팔자 · 오늘의 운세 · 2027 신년운세 · 3장 타로</p>
+    <figure class="hero">
+      <picture>
+        <source srcset="https://go4910-dev.github.io/unsecheop/assets/sajumint_hero.webp" type="image/webp">
+        <img src="https://go4910-dev.github.io/unsecheop/assets/sajumint_hero.png" width="1493" height="640" alt="사주민트(SajuMint) 2027 정미년 일러스트 — 초승달, 염소자리 별자리, 네 개의 금빛 사주 기둥과 민트 잎" loading="eager" decoding="async">
+      </picture>
+    </figure>
     <p class="lead">
-      운세첩은 정통 만세력(24절기 태양 황경 기준)으로 사주팔자를 풀어 주는 무료 운세 웹앱입니다.
+      <b>사주민트(SajuMint)</b>는 정통 만세력(24절기 태양 황경 기준)으로 사주팔자를 풀어 주는 무료 운세 웹앱입니다.
       생년월일시만 입력하면 사주 원국, 오행, 십신, 10년 대운, 월별 운세와 3장 타로 해석까지 한 번에 볼 수 있습니다.
     </p>
     <ul class="features">
@@ -101,10 +155,17 @@
       <li><b>신년운세</b>2026·2027 세운과 월별 흐름</li>
       <li><b>타로</b>메이저 아르카나 3장 카드 해석</li>
     </ul>
-    <a class="cta" href="https://go4910-dev.github.io/unsecheop/">운세첩 열기<span class="arrow" aria-hidden="true">→</span></a>
+    <a class="cta" href="https://go4910-dev.github.io/unsecheop/">사주민트 열기<span class="arrow" aria-hidden="true">→</span></a>
+    <nav class="langs" aria-label="언어 선택">
+      <a href="https://go4910-dev.github.io/unsecheop/">한국어</a>
+      <a href="https://go4910-dev.github.io/unsecheop/en/">English</a>
+      <a href="https://go4910-dev.github.io/unsecheop/ja/">日本語</a>
+      <a href="https://go4910-dev.github.io/unsecheop/zh-tw/">繁體中文</a>
+    </nav>
   </div>
   <footer>
-    <p>운세첩은 전통 명리학과 타로를 바탕으로 한 오락·참고용 콘텐츠입니다. 의료·법률·투자 등 중요한 결정의 근거로 삼지 마세요.</p>
+    <p>사주민트(SajuMint)는 전통 명리학과 타로를 바탕으로 한 오락·참고용 콘텐츠입니다. 의료·법률·투자 등 중요한 결정의 근거로 삼지 마세요.</p>
+    <p class="copy">© 2027 SajuMint · 사주민트</p>
   </footer>
 </main>
 </body>
